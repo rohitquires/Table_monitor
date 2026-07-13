@@ -1,0 +1,30 @@
+{
+   "camera": {
+    "mode": "video",
+
+    "video_path": "test_videos/restaurant.mp4",
+
+    "ip": "192.168.1.100",
+    "port": 554,
+    "username": "admin",
+    "password": "password",
+    "stream": "/stream1"
+    },
+
+    "model": {
+        "path": "models/best.pt",
+        "confidence": 0.007
+    },
+
+    "detection": {
+        "split_line": 742,
+        "check_interval_seconds": 5,
+        "alert_after_seconds": 60
+    },
+
+    "email": {
+        "sender": "sender@example.com",
+        "app_password": "your_app_password",
+        "receiver": "manager@example.com"
+    }
+}
